@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Purge archived conversations",
+    "description": "Adds a \"Purge archived\" page to the left sidebar: select archived conversations to permanently delete their full session logs and projection-cache records and to clear the archive entry — deleted rows disappear from the sidebar immediately. Subagent sub-sessions are deleted with their parent. Conversations still open in memory are skipped until closed. Not deleted: the shared attachment store, files in your working directories, and conversations forked from these sessions — each fork keeps its own copy of the history.",
+    "detail": "docs/DETAIL.md"
+  }
+}
