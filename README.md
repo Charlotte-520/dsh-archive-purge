@@ -28,6 +28,17 @@ DSH ships archiving but no deletion — the persistence seam documents pruning a
 
 ## 安装 / Install
 
+**最快 / Fastest**：打开 DeepSeek Harness → 左侧栏 **插件 / Plugins** → **添加插件 / Add plugin** → 直接粘贴本仓库地址：
+
+```text
+https://github.com/Charlotte-520/dsh-archive-purge
+```
+
+DSH 会自动 clone 并安装启用，无需下载、无需 GitHub 账号。
+DSH clones and installs it for you — no download, no GitHub account needed.
+
+其他 / Otherwise:
+
 1. 下载本仓库（`git clone` 或 **Code → Download ZIP** 并解压）。
    Download or clone this repository.
 2. 打开 DeepSeek Harness → 左侧栏 **插件 / Plugins** → **添加插件 / Add plugin** → 选择本目录（包含 `package.json` 的文件夹）。
